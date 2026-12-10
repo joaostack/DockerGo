@@ -7,7 +7,7 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
-func userRoutes(router *gin.RouterGroup) {
+func dockerRoutes(router *gin.RouterGroup) {
 	docker := docker.NewDockerClient()
 	controllers := controllers.NewControllers(docker)
 
