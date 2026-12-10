@@ -14,7 +14,7 @@ func Setup() *gin.Engine {
 	router := r.Group("/api")
 
 	// register routes
-	userRoutes(router)
+	dockerRoutes(router)
 
 	return r
 }
